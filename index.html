@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f7f2">
+<title>Shivam & Maya | Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f8f7f2;--ink:#252923;--muted:#777b70;--sage:#64745c;--line:#d9d9cf;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;font-weight:300}button,input,select,textarea{font:inherit}a{color:inherit;text-decoration:none}
+.wrap{width:min(100% - 38px,850px);margin:auto}.section{padding:86px 0;text-align:center}.eyebrow{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--sage)}h1,h2,h3,p{margin-top:0}.serif{font-family:"Cormorant Garamond",serif}.script{font-family:"Great Vibes",cursive;font-weight:400}.floral{width:min(260px,70%);height:48px;object-fit:contain;margin:0 auto 20px;display:block;opacity:.9}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:50px 18px 35px;position:relative;overflow:hidden;background:linear-gradient(180deg,#fbfaf6 0%,#f8f7f2 42%,#e8e9df 100%)}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(0deg,rgba(38,51,38,.14),transparent);pointer-events:none}
+.hero-inner{position:relative;z-index:1;width:min(100%,680px)}.hero h1{font:600 clamp(58px,12vw,108px)/.83 "Cormorant Garamond",serif;letter-spacing:-3px;margin:18px 0 12px}.hero .amp{font:400 clamp(34px,7vw,58px) "Great Vibes",cursive;color:var(--sage);display:block;margin:5px 0}.hero-photo{width:min(82%,460px);height:clamp(260px,58vw,430px);margin:28px auto 22px;object-fit:cover;object-position:center 35%;border-radius:48% 48% 5px 5px;filter:saturate(.72);box-shadow:0 18px 50px #39433320}.hero .date{font:500 15px "Cormorant Garamond",serif;letter-spacing:3px}.hero .invite{font:400 31px "Great Vibes",cursive;color:var(--sage);margin:0}
+.btn{border:1px solid var(--sage);background:var(--sage);color:#fff;padding:13px 24px;border-radius:30px;font-size:11px;letter-spacing:1px;cursor:pointer;display:inline-block;transition:.2s}.btn:hover{background:#465540}.btn.outline{background:transparent;color:var(--sage)}
+.intro{max-width:600px;margin:auto}.intro h2{font:500 clamp(32px,6vw,48px)/1.05 "Cormorant Garamond",serif}.intro p{color:var(--muted);font-size:13px;line-height:1.9}
+.countdown{display:flex;justify-content:center;gap:clamp(14px,5vw,42px);margin:30px 0}.countdown strong{display:block;font:500 38px "Cormorant Garamond",serif}.countdown span{font-size:9px;letter-spacing:2px;color:var(--muted);text-transform:uppercase}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:35px}.panel{padding:30px 20px;border:1px solid var(--line);background:#ffffff70}.panel h3{font:500 30px "Cormorant Garamond",serif;margin:8px 0}.panel p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}
+.photo-wide{width:100%;height:clamp(240px,55vw,430px);object-fit:cover;filter:saturate(.72);display:block;margin:32px 0}
+.venue-card{background:#eceee6;padding:48px 24px;margin-top:30px}.venue-card h3{font:500 40px "Cormorant Garamond",serif;margin:12px 0}.venue-card p{font-size:12px;color:var(--muted);line-height:1.8}
+.timeline{max-width:570px;margin:35px auto 0;text-align:left}.event{display:grid;grid-template-columns:105px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}.event time{font-size:11px;letter-spacing:1px;color:var(--sage);padding-top:5px}.event h3{font:500 25px "Cormorant Garamond",serif;margin:0 0 5px}.event p{font-size:12px;color:var(--muted);margin:0;line-height:1.7}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}.gallery img{width:100%;height:260px;object-fit:cover;filter:saturate(.72)}.gallery img:first-child{height:390px;grid-row:span 2}
+.rsvp{max-width:520px;margin:30px auto 0;text-align:left;border:1px solid var(--line);padding:28px;background:#fff9}.rsvp label{display:block;font-size:10px;letter-spacing:1px;margin:14px 0 6px;color:var(--muted)}.rsvp input,.rsvp select,.rsvp textarea{width:100%;border:1px solid var(--line);background:#fff;padding:12px;color:var(--ink);outline:none}.rsvp textarea{min-height:75px;resize:vertical}.rsvp .btn{width:100%;margin-top:18px}
+footer{padding:65px 18px;text-align:center;background:#eceee6}footer .script{font-size:52px;color:var(--sage)}footer p{font-size:11px;color:var(--muted);letter-spacing:1px}
+.music{position:fixed;right:16px;bottom:16px;z-index:5;border:1px solid var(--line);background:#fff;color:var(--sage);border-radius:30px;padding:11px 16px;font-size:11px;box-shadow:0 5px 20px #00000010;cursor:pointer}
+.small-note{font-size:10px;color:#85877d;line-height:1.7;margin-top:12px}
+@media(max-width:560px){.section{padding:66px 0}.split{gap:9px}.panel{padding:24px 12px}.panel h3{font-size:25px}.gallery img{height:190px}.gallery img:first-child{height:292px}.event{grid-template-columns:78px 1fr;gap:12px}.hero-photo{width:88%}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+ <div class="hero-inner">
+  <div class="eyebrow">॥ श्री गणेशाय नमः ॥</div>
+  <svg class="floral" viewBox="0 0 360 58" aria-label="Botanical floral decoration"><g fill="none" stroke="#829078" stroke-width="1.4"><path d="M15 48 Q90 -8 180 34 Q270 -8 345 48"/><path d="M60 30q-24-28-36-8 7 24 36 8zm36-8q-4-28-25-19-8 23 25 19zm168 0q4-28 25-19 8 23-25 19zm-36 8q24-28 36-8-7 24-36 8z"/></g><g fill="#a9b39f"><ellipse cx="145" cy="24" rx="8" ry="17" transform="rotate(-35 145 24)"/><ellipse cx="215" cy="24" rx="8" ry="17" transform="rotate(35 215 24)"/><circle cx="180" cy="30" r="5"/></g></svg>
+  <p class="eyebrow">Together with our families</p>
+  <h1>SHIVAM<span class="amp">&</span>MAYA</h1>
+  <p class="invite">joyfully invite you</p>
+  <img class="hero-photo" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85" alt="Wedding couple portrait">
+  <p class="date">SUNDAY · 25 APRIL 2027</p>
+  <a class="btn" href="#details">SAVE THE DATE</a>
+ </div>
+</header>
+
+<main>
+<section class="section" id="details"><div class="wrap intro">
+ <p class="eyebrow">A beautiful beginning</p><h2>Two hearts, one beautiful journey</h2>
+ <p>With the blessings of our elders and the love of our families, we invite you to celebrate the beginning of our forever.</p>
+ <div class="countdown" aria-live="polite"><div><strong id="days">—</strong><span>Days</span></div><div><strong id="hours">—</strong><span>Hours</span></div><div><strong id="mins">—</strong><span>Minutes</span></div><div><strong id="secs">—</strong><span>Seconds</span></div></div>
+ <button class="btn outline" id="calendarBtn" type="button">ADD TO CALENDAR</button>
+ </div>
+ <div class="wrap split">
+  <div class="panel"><span class="eyebrow">The groom</span><h3>Shivam Meena</h3><p>Son of<br>Ramhet Meena & Mithilesh Meena</p><p class="small-note">Grandson of<br>स्व. पटेल नेनकराम जी मीना</p></div>
+  <div class="panel"><span class="eyebrow">The bride</span><h3>Maya Meena</h3><p>Daughter of<br>Imrat Meena & Reena Meena</p></div>
+ </div>
+</section>
+
+<section class="section" style="padding-top:15px"><div class="wrap">
+ <img class="photo-wide" src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1400&q=85" alt="Wedding celebration">
+ <p class="eyebrow">The venue</p><div class="venue-card"><h3>Prem Shree Garden</h3><p>Binaganj<br>Join us as we celebrate love, laughter and a lifetime of togetherness.</p><a class="btn outline" href="https://www.google.com/maps/search/?api=1&query=Prem+Shree+Garden+Binaganj" target="_blank" rel="noopener">GET DIRECTIONS</a></div>
+ </div></section>
+
+<section class="section"><div class="wrap"><p class="eyebrow">The celebration</p><h2 class="serif" style="font-size:46px;margin:10px 0">Wedding Timeline</h2>
+ <div class="timeline">
+  <div class="event"><time>TO BE UPDATED</time><div><h3>Guest Arrival</h3><p>We look forward to welcoming you and your family.</p></div></div>
+  <div class="event"><time>TO BE UPDATED</time><div><h3>Wedding Ceremony</h3><p>The sacred moments and beautiful rituals.</p></div></div>
+  <div class="event"><time>TO BE UPDATED</time><div><h3>Celebration & Dinner</h3><p>Join us for blessings, joy and a memorable evening.</p></div></div>
+ </div><p class="small-note">Exact event timings will be shared soon.</p>
+ </div></section>
+
+<section class="section" style="background:#eff0e9"><div class="wrap"><p class="eyebrow">Moments to remember</p><h2 class="serif" style="font-size:46px;margin:10px 0">Our Gallery</h2><p class="small-note">Replace these sample pictures with your own pre-wedding photographs.</p>
+ <div class="gallery">
+  <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=85" alt="Couple moment">
+  <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85" alt="Wedding flowers">
+  <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=85" alt="Wedding celebration">
+ </div></div></section>
+
+<section class="section" id="rsvp"><div class="wrap"><p class="eyebrow">Kindly respond</p><h2 class="script" style="font-size:68px;color:var(--sage);margin:0">RSVP</h2><p class="intro" style="font-size:12px;color:var(--muted)">Your presence would mean the world to us as we begin this new chapter together.</p>
+ <form class="rsvp" id="rsvpForm">
+  <label for="guest">FULL NAME</label><input id="guest" name="guest" required placeholder="Your name">
+  <label for="attendance">WILL YOU BE JOINING US?</label><select id="attendance" name="attendance"><option>Joyfully accepts</option><option>Regretfully declines</option></select>
+  <label for="people">NUMBER OF GUESTS</label><select id="people" name="people"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select>
+  <label for="message">MESSAGE (OPTIONAL)</label><textarea id="message" name="message" placeholder="Send your wishes..."></textarea>
+  <button class="btn" type="submit">SEND RESPONSE</button>
+  <p class="small-note">This RSVP opens your email app with the response filled in. Add a family email address in the script to receive replies.</p>
+ </form></div></section>
+</main>
+<footer><svg class="floral" viewBox="0 0 360 58"><g fill="none" stroke="#829078" stroke-width="1.4"><path d="M15 48 Q90 -8 180 34 Q270 -8 345 48"/></g><g fill="#a9b39f"><ellipse cx="145" cy="24" rx="8" ry="17" transform="rotate(-35 145 24)"/><ellipse cx="215" cy="24" rx="8" ry="17" transform="rotate(35 215 24)"/><circle cx="180" cy="30" r="5"/></g></svg><div class="script">Thank You</div><p>WITH LOVE & GRATITUDE</p><p>SHIVAM & MAYA · 25.04.2027</p><a class="btn outline" href="#home">BACK TO TOP</a></footer>
+
+<audio id="weddingAudio" preload="none" loop><source src="https://drive.google.com/uc?export=download&id=1gqj20wct_2qZ27ylXNi7EumMsTNd5vVu" type="audio/mpeg"></audio>
+<button class="music" id="musicBtn" type="button" aria-label="Toggle wedding music">♫ Music: Off</button>
+<script>
+const weddingDate = new Date('2027-04-25T17:00:00+05:30');
+function updateCountdown(){let d=Math.max(0,weddingDate-new Date());const vals=[Math.floor(d/86400000),Math.floor(d/3600000)%24,Math.floor(d/60000)%60,Math.floor(d/1000)%60];['days','hours','mins','secs'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'))}
+updateCountdown();setInterval(updateCountdown,1000);
+document.getElementById('calendarBtn').addEventListener('click',()=>{const ics=['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT','DTSTART:20270425T113000Z','DTEND:20270425T180000Z','SUMMARY:Wedding of Shivam & Maya','LOCATION:Prem Shree Garden, Binaganj','END:VEVENT','END:VCALENDAR'].join('\\r\\n');const blob=new Blob([ics],{type:'text/calendar'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Shivam-Maya-Wedding.ics';a.click();URL.revokeObjectURL(a.href)});
+const audio=document.getElementById('weddingAudio'), musicBtn=document.getElementById('musicBtn');let playing=false;
+musicBtn.addEventListener('click',async()=>{try{if(!playing){await audio.play();playing=true;musicBtn.textContent='♫ Music: On'}else{audio.pause();playing=false;musicBtn.textContent='♫ Music: Off'}}catch(e){musicBtn.textContent='♫ Music unavailable';alert('Google Drive audio could not be played. Please add the MP3 file to your website folder and update the audio source.')}});
+document.getElementById('rsvpForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const body=`Name: ${f.get('guest')}\\nResponse: ${f.get('attendance')}\\nGuests: ${f.get('people')}\\nMessage: ${f.get('message')}`;const recipient='';if(!recipient){alert('RSVP details are ready. Please add your email address in the website code to receive responses.');return}location.href=`mailto:${recipient}?subject=${encodeURIComponent('Wedding RSVP - Shivam & Maya')}&body=${encodeURIComponent(body)}`});
+</script>
+</body></html>
